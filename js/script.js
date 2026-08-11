@@ -148,6 +148,44 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // ===== FORM DELIVERY (local Node server, or FormSubmit fallback on static hosts) =====
+  const FORM_SUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/chaudharysufiyan27@gmail.com';
+  const IS_LOCAL = ['localhost', '127.0.0.1', '::1'].includes(window.location.hostname);
+
+  async function sendForm(payload, fallbackSubject) {
+    if (IS_LOCAL) {
+      const url = payload.feedback ? '/api/feedback' : '/api/contact';
+      const body = payload.feedback
+        ? { rating: payload.rating, message: payload.feedback }
+        : payload;
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body)
+      });
+      const data = await res.json().catch(() => ({}));
+      return { ok: res.ok && data.success === true, message: data.message || '' };
+    }
+    const res = await fetch(FORM_SUBMIT_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        name: payload.name || 'Website visitor',
+        email: payload.email || '',
+        phone: payload.phone || '',
+        subject: payload.subject || fallbackSubject,
+        message: (payload.feedback ? 'Rating: ' + payload.rating + '/5\n\n' : '') + (payload.feedback || payload.message || ''),
+        _subject: payload.feedback
+          ? '[Website Feedback] ' + payload.rating + '/5 stars'
+          : '[Website Contact] ' + (payload.subject || fallbackSubject),
+        _template: 'table',
+        _captcha: 'false'
+      })
+    });
+    const data = await res.json().catch(() => ({}));
+    return { ok: res.ok && String(data.success).toLowerCase() === 'true', message: data.message || '' };
+  }
+
   // ===== CONTACT FORM (SMTP) =====
   const contactForm = document.getElementById('contactForm');
   const contactFormStatus = document.getElementById('contactFormStatus');
@@ -181,18 +219,13 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      const data = await response.json().catch(() => ({}));
-      if (response.ok && data.success) {
+      const result = await sendForm(payload, 'General Query');
+      if (result.ok) {
         btn.textContent = 'Message Sent!';
         btn.style.background = '#28a745';
         if (contactFormStatus) {
           contactFormStatus.className = 'form-status success';
-          contactFormStatus.textContent = data.message || 'Your message has been sent successfully.';
+          contactFormStatus.textContent = result.message || 'Your message has been sent successfully.';
         }
         this.reset();
       } else {
@@ -200,7 +233,7 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.style.background = '#dc3545';
         if (contactFormStatus) {
           contactFormStatus.className = 'form-status error';
-          contactFormStatus.textContent = data.message || 'Sorry, we could not send your message. Please try again.';
+          contactFormStatus.textContent = result.message || 'Sorry, we could not send your message. Please try again.';
         }
       }
     } catch (err) {
@@ -399,18 +432,13 @@ document.addEventListener('DOMContentLoaded', () => {
     this.dataset.sending = 'true';
 
     try {
-      const response = await fetch('/api/feedback', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ rating: currentRating, message: feedbackMsg })
-      });
-      const data = await response.json().catch(() => ({}));
-      if (response.ok && data.success) {
+      const result = await sendForm({ feedback: feedbackMsg, rating: currentRating }, 'Website Feedback');
+      if (result.ok) {
         btn.textContent = 'Thank You!';
         btn.style.background = '#28a745';
         if (feedbackFormStatus) {
           feedbackFormStatus.className = 'form-status success';
-          feedbackFormStatus.textContent = data.message || 'Thank you for your feedback!';
+          feedbackFormStatus.textContent = result.message || 'Thank you for your feedback!';
         }
         this.reset();
         currentRating = 0;
@@ -420,7 +448,7 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.style.background = '#dc3545';
         if (feedbackFormStatus) {
           feedbackFormStatus.className = 'form-status error';
-          feedbackFormStatus.textContent = data.message || 'Sorry, we could not send your feedback. Please try again.';
+          feedbackFormStatus.textContent = result.message || 'Sorry, we could not send your feedback. Please try again.';
         }
       }
     } catch (err) {
