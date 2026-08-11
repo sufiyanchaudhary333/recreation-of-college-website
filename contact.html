@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - St Peter Educational Institutions</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader"><div class="loader"></div></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">St Peter <span>Educational Institutions</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="courses.html" id="coursesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Courses</a>
+            <ul class="dropdown-menu" aria-labelledby="coursesDropdown">
+              <li><a class="dropdown-item" href="courses/pre-school-education.html">Pre School Education</a></li>
+              <li><a class="dropdown-item" href="courses/high-school.html">High School (KG - 10th)</a></li>
+              <li><a class="dropdown-item" href="courses/junior-college-science.html">Junior College - Science</a></li>
+              <li><a class="dropdown-item" href="courses/junior-college-commerce.html">Junior College - Commerce</a></li>
+              <li><a class="dropdown-item" href="courses/junior-college-arts.html">Junior College - Arts</a></li>
+              <li><a class="dropdown-item" href="courses/degree-college.html">Degree College</a></li>
+              <li><a class="dropdown-item" href="courses/vocational-courses.html">Vocational Courses</a></li>
+              <li><a class="dropdown-item" href="courses/computer-courses.html">Computer Courses</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1 class="reveal">Contact Us</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Contact Info Cards -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="subtitle"><i class="fas fa-address-card me-2"></i>Get In Touch</span>
+        <h2>We'd Love to <span>Hear From You</span></h2>
+        <div class="title-line"></div>
+        <p>Have a question or want to enroll? Reach out to us and we'll get back to you promptly.</p>
+      </div>
+      <div class="row g-4 card-row">
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card animate-card">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h5>Our Location</h5>
+            <p>St.Peter Educational Welfare Society, Near Diwanman Talao, <br>Vasai Road West, Palghar, Maharashtra </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card animate-card">
+            <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+            <h5>Phone Number</h5>
+            <p>+91 966 587 7760<br>+91 966 587 7761</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card animate-card">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <h5>Email Address</h5>
+            <p>info@stpeterseducation.com<br>admissions@stpeters.com</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card animate-card">
+            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+            <h5>Working Hours</h5>
+            <p>Mon - Sat: 7:30 AM - 2:30 PM<br>Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form & Map -->
+  <section class="section-padding" style="background:var(--secondary);padding-top:0;">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <div class="contact-form-wrapper reveal-left">
+            <h4 class="mb-4" style="color:var(--primary);font-weight:600;"><i class="fas fa-paper-plane me-2" style="color:var(--accent);"></i>Send us a Message</h4>
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6 form-floating-animate">
+                  <label for="name">Full Name</label>
+                  <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="col-md-6 form-floating-animate">
+                  <label for="email">Email Address</label>
+                  <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="col-12 form-floating-animate">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+                </div>
+                <div class="col-12 form-floating-animate">
+                  <label for="subject">Subject</label>
+                  <select class="form-control" id="subject">
+                    <option value="">Select a subject</option>
+                    <option value="Admission Inquiry">Admission Inquiry</option>
+                    <option value="General Query">General Query</option>
+                    <option value="Feedback">Feedback</option>
+                    <option value="Event Participation">Event Participation</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="col-12 form-floating-animate">
+                  <label for="message">Your Message</label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+                <div class="col-12 form-floating-animate">
+                  <button type="submit" class="btn btn-primary-custom btn-glow"><i class="fas fa-paper-plane me-2"></i>Send Message</button>
+                </div>
+                <div class="col-12">
+                  <div class="form-status" id="contactFormStatus" role="alert"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="map-container reveal-right">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.759344971039!2d72.81827297498549!3d19.379570281888498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7aebdea8dde41%3A0x28ff6f0d78d1b88b!2sSt%20Peter%20Junior%20College%20of%20Science%2CCommerce%20and%20Arts!5e0!3m2!1sen!2sin!4v1786002382328!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <div class="mt-4">
+            <div class="contact-form-wrapper reveal">
+              <h4 class="mb-3" style="color:var(--primary);font-weight:600;"><i class="fas fa-question-circle me-2" style="color:var(--accent);"></i>Quick Feedback</h4>
+              <form id="feedbackForm">
+                <div class="mb-3">
+                  <div class="rating d-flex gap-2 mb-3" style="font-size:1.5rem;color:#ffc107;">
+                    <i class="far fa-star" data-rate="1"></i>
+                    <i class="far fa-star" data-rate="2"></i>
+                    <i class="far fa-star" data-rate="3"></i>
+                    <i class="far fa-star" data-rate="4"></i>
+                    <i class="far fa-star" data-rate="5"></i>
+                  </div>
+                  <textarea class="form-control" rows="3" id="feedbackMessage" placeholder="Share your feedback..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary-custom btn-glow"><i class="fas fa-comment me-2"></i>Submit Feedback</button>
+                <div class="form-status mt-3" id="feedbackFormStatus" role="alert"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="subtitle"><i class="fas fa-question-circle me-2"></i>FAQ</span>
+        <h2>Frequently Asked <span>Questions</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item animate-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  How can I apply for admission?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">You can apply for admission by filling our online application form available on the website, or by visiting the college campus in person. Our counselors will guide you through the entire admission process step-by-step.</div>
+              </div>
+            </div>
+            <div class="accordion-item animate-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  What are the documents required for admission?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">You will need your previous academic mark sheets, leaving certificate, transfer certificate, caste certificate (if applicable), passport-size photographs, and Aadhar card. Specific requirements may vary by course.</div>
+              </div>
+            </div>
+            <div class="accordion-item animate-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  What courses are available for 11th and 12th?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">We offer Science (Physics, Chemistry, Biology, Mathematics), Commerce (Accountancy, Economics, Business Studies), and Arts (History, Political Science, Sociology, Psychology) streams for 11th and 12th standard students.</div>
+              </div>
+            </div>
+            <div class="accordion-item animate-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Is there transportation facility available?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Yes, we provide safe and reliable bus transportation for students covering major routes across Vasai and nearby areas. The transport facility is available for both school and junior college students.</div>
+              </div>
+            </div>
+            <div class="accordion-item animate-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  What are the school timings?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">School operates from Monday to Saturday, 7:30 AM to 2:30 PM. Sunday is a holiday. Timings may vary slightly for different grades and during examination periods.</div>
+              </div>
+            </div>
+            <div class="accordion-item animate-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                  Does the college have hostel facilities?
+                </button>
+              </h2>
+              <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Currently, we do not have on-campus hostel facilities. However, we can help students find safe and affordable accommodation options near the campus. Please contact our administration for more details.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="reveal">Start Your Journey Today</h2>
+      <p class="reveal">Take the first step towards quality education. Enroll now at St Peter's Education.</p>
+      <a href="tel:+919665877760" class="btn btn-primary-custom btn-lg btn-glow reveal"><i class="fas fa-phone-alt me-2"></i>Call Now: +91 966 587 7760</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h5>St Peter Educational Institutions</h5>
+          <p>Saint Peter Education & Welfare Society is committed to bringing out the best in every student by imparting a strong educational foundation and offering a 360-degree learning environment.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/SaintPeterEnglishHighSchool"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/stpeterseducation/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/channel/UCMqmkxuJN5XRAhHe0qqoGVQ"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Our Courses</h5>
+          <ul class="footer-links">
+            <li><a href="courses/pre-school-education.html">Pre-School</a></li>
+            <li><a href="courses/high-school.html">High School (KG-10th)</a></li>
+            <li><a href="courses/junior-college-science.html">Science (11th-12th)</a></li>
+            <li><a href="courses/junior-college-commerce.html">Commerce (11th-12th)</a></li>
+            <li><a href="courses/junior-college-arts.html">Arts (11th-12th)</a></li>
+            <li><a href="courses/degree-college.html">Degree college</a></li>
+            <li><a href="courses/vocational-courses.html">Vocational Courses</a></li>
+            <li><a href="courses/computer-courses.html">Computer Courses</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact Info</h5>
+          <ul class="footer-links footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i><span>St. Peter Educational Welfare Society, Near Diwanman Talav, Vasai Road West, Palghar, Maharashtra 401-202</span></li>
+            <li><i class="fas fa-phone"></i><span>+91 966 587 7760</span></li>
+            <li><i class="fas fa-envelope"></i><span>info@stpeterseducation.com</span></li>
+            <li><i class="fas fa-clock"></i><span>Mon - Sat: 7:30 AM - 2:30 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 St Peter Educational Institutions. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color:var(--accent);"></i> by Our Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
