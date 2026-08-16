@@ -142,7 +142,7 @@ h1, h2, h3, h4, h5, h6 {
   content: '';
   position: absolute;
   inset: 0;
-  background: url('https://stpeterseducation.com/wp-content/uploads/2021/02/Building-01B-1024x684.jpg') center/cover;
+  background: url('images/Building-01B-1024x684.jpg') center/cover;
   opacity: 0.08;
   animation: heroBgPan 30s linear infinite;
 }
@@ -419,7 +419,7 @@ h1, h2, h3, h4, h5, h6 {
   content: '';
   position: absolute;
   inset: 0;
-  background: url('https://stpeterseducation.com/wp-content/uploads/2020/04/College-students-in-the-campus.png') center/cover;
+  background: url('images/College-students-in-the-campus.png') center/cover;
   opacity: 0.05;
 }
 .stat-box {
@@ -502,7 +502,7 @@ h1, h2, h3, h4, h5, h6 {
   content: '';
   position: absolute;
   inset: 0;
-  background: url('https://stpeterseducation.com/wp-content/uploads/2020/04/College-students-in-the-campus.png') center/cover;
+  background: url('images/College-students-in-the-campus.png') center/cover;
   opacity: 0.05;
 }
 .cta-section h2 {
@@ -607,7 +607,7 @@ h1, h2, h3, h4, h5, h6 {
   content: '';
   position: absolute;
   inset: 0;
-  background: url('https://stpeterseducation.com/wp-content/uploads/2021/02/Building-01B-1024x684.jpg') center/cover;
+  background: url('images/Building-01B-1024x684.jpg') center/cover;
   opacity: 0.06;
 }
 .page-banner h1 {
