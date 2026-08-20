@@ -1199,40 +1199,50 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ===== NAVBAR DROPDOWN (COURSES MENU) ===== */
-.navbar .nav-link.dropdown-toggle::after {
-  content: '\f078';
-  font-family: 'Font Awesome 6 Free';
-  font-weight: 900;
-  font-size: 1rem;
-  border: none;
-  margin-left: 8px;
-  color: var(--accent);
-  background: rgba(255, 255, 255, 0.12);
-  border-radius: 50%;
-  width: 28px;
-  height: 28px;
-  line-height: 28px;
-  text-align: center;
-  display: inline-block;
-  vertical-align: middle;
-  transition: transform 0.3s ease, color 0.3s ease, background 0.3s ease;
+.nav-item.dropdown {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 0;
 }
-.navbar .nav-link.dropdown-toggle:hover::after,
-.navbar .nav-link.dropdown-toggle.active::after {
+.nav-item.dropdown .nav-link {
+  padding-right: 4px !important;
+}
+.dropdown-arrow {
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+  color: var(--accent);
+  font-size: 0.75rem;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease, background 0.3s ease;
+  padding: 0;
+  margin-left: -4px;
+  flex-shrink: 0;
+}
+.dropdown-arrow:hover {
   color: var(--primary);
   background: var(--gradient-accent);
 }
-.navbar .nav-link.dropdown-toggle.show::after {
+.dropdown-arrow.show {
   transform: rotate(180deg);
 }
 .navbar .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: -4px;
   background: var(--primary-light);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-hover);
   padding: 10px;
-  min-width: 260px;
+  min-width: 300px;
   animation: dropdownIn 0.3s ease;
+  margin-top: -2px;
 }
 @keyframes dropdownIn {
   from { opacity: 0; transform: translateY(-8px); }
@@ -1259,11 +1269,19 @@ h1, h2, h3, h4, h5, h6 {
 }
 @media (max-width: 991.98px) {
   .navbar .dropdown-menu {
+    position: static !important;
     background: transparent;
     border: none;
     box-shadow: none;
     padding-left: 12px;
     min-width: 100%;
+    margin-top: 0;
+  }
+  .dropdown-arrow {
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+    font-size: 0.6rem;
   }
   .navbar .dropdown-item {
     color: rgba(255, 255, 255, 0.8);
